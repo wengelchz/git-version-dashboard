@@ -1,0 +1,8 @@
+frontend/build/
+frontend/.dart_tool/
+frontend/.flutter-plugins-dependencies
+frontend/windows/flutter/
+frontend/.idea/
+*.lock
+.git-dashboard-order.json
+crash.log
